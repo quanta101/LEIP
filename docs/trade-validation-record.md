@@ -234,3 +234,223 @@ Source content supplied to the LEIP project through a text transcription of the 
 
 **LEIP — Lesotho Economic Intelligence Platform**  
 Understand the numbers, explore the trends, and trace the sources.
+
+---
+
+# Q1 2026 Validation Addendum
+
+**Publication:** 1st Quarter Foreign Trade Statistics Report 2026  
+**Report number:** Statistical Report No. 15 of 2026  
+**Reference period:** January–March 2026  
+**Publisher:** Bureau of Statistics, Lesotho  
+**Source:** Complete report text supplied by the project owner  
+**Validation status:** Preliminary; unresolved discrepancies remain
+
+## A1. Methodology and Comparability
+
+The Q1 report specifies:
+
+- General Trade System.
+- Imports valued CIF.
+- Exports valued FOB.
+- SITC Revision 4.
+- HS 2022 at 8-digit level.
+- Revenue Services Lesotho (RSL) administrative records and ASYCUDA.
+- Lesotho Highlands Development Authority (LHDA) for electricity and bulk water exports.
+- Lesotho Electricity Company (LEC) for electricity imports.
+- EUROTRACE and SQL Server processing.
+- Target publication lag of 60 days.
+
+These methodological statements are consistent with those documented in the Q2 2026 report. This supports preliminary comparison, but does not independently establish full consistency of all underlying tables and commodity groupings.
+
+## A2. Q1 2026 Headline Figures
+
+All values are in Million Maloti.
+
+| Indicator | Q1 2026 published value |
+|---|---:|
+| Imports (CIF), Annex I world total | 7,422 |
+| Exports (FOB), Annex I world total | 3,640 |
+| Trade balance | -3,782 |
+| Total trade value | 11,062 |
+
+Monthly figures:
+
+| Month | Imports | Exports | Trade balance |
+|---|---:|---:|---:|
+| January 2026 | 2,361 | 1,039 | -1,322 |
+| February 2026 | 2,481 | 1,489 | -992 |
+| March 2026 | 2,581 | 1,113 | -1,468 |
+| Monthly sum | 7,423 | 3,641 | -3,782 |
+
+Monthly sums differ from Annex I world totals by M1 million for imports and M1 million for exports.
+
+The monthly trade balances sum to the reported quarterly balance of -M3,782 million.
+
+Total trade value calculated from Annex I is M11,062 million. Monthly sums produce M11,064 million.
+
+These differences may reflect rounding, but this has not been confirmed by BOS.
+
+## A3. Q1 and Q2 2026 Comparison
+
+| Indicator | Q1 2026 | Q2 2026 |
+|---|---:|---:|
+| Imports | 7,422 | 8,052.6 |
+| Exports | 3,640 | 3,900.3 |
+| Trade balance | -3,782 | -4,152.3 |
+| Total trade value | 11,062 | 11,952.9 |
+
+Q1 uses Annex I world totals; Q2 uses the published quarterly totals.
+
+Calculated quarter-on-quarter changes:
+
+- Imports increased by approximately 8.5%.
+- Exports increased by approximately 7.2%.
+- The trade deficit widened by approximately 9.8%.
+- Total trade value increased by approximately 8.1%.
+
+These are LEIP calculations, not separately published BOS growth indicators.
+
+## A4. Q1 Data Quality Findings
+
+### A4.1 Outdated overview figures
+
+The Q1 publication contains an overview labelled "4th Quarter 2025". It reports imports of M7,423 million and exports of M3,641 million rather than clearly presenting a Q1 2026 overview.
+
+These figures resemble the Q1 monthly sums, but the period label is inconsistent.
+
+Do not treat this overview as a reliable Q1 summary without clarification.
+
+### A4.2 Monthly and quarterly total differences
+
+Monthly imports sum to M7,423 million, while Annex I reports M7,422 million.
+
+Monthly exports sum to M3,641 million, while Annex I reports M3,640 million.
+
+Status: Unresolved; possible rounding difference.
+
+### A4.3 Import partner table arithmetic
+
+The ten import partner values in Table 2 sum to M7,174 million, while the table reports M7,153 million.
+
+The displayed values are:
+
+- South Africa: M6,180 million
+- China with Taiwan: M531 million
+- Japan: M212 million
+- India: M62 million
+- Zimbabwe: M53 million
+- Germany: M36 million
+- Mozambique: M34 million
+- Hong Kong: M23 million
+- Zambia: M22 million
+- USA: M21 million
+
+Annex I separately reports China at M531 million and Taiwan at M71 million. The Table 2 label "China with Taiwan" and its M531 million value require clarification.
+
+Status: Unresolved; do not use the partner table total as a reconciled world total.
+
+### A4.4 SACU and SADC discrepancy
+
+The narrative describes SACU imports as M6,317 million.
+
+Annex I reports:
+
+| Group | Imports (Million Maloti) |
+|---|---:|
+| SACU | 6,208 |
+| SADC | 6,317 |
+
+The narrative appears to attribute the SADC figure to SACU.
+
+Status: Unresolved reporting or labelling error.
+
+### A4.5 Export partner coverage
+
+The ten export partner values in Table 4 sum to M3,632 million. Annex I reports world exports of M3,640 million.
+
+The M8 million difference may represent other partners or rounding. The table reports a total of M3,632 million and 99.8 percent.
+
+The top-ten total must not replace the world total.
+
+### A4.6 Commodity grouping consistency
+
+The Q1 report states clothing and footwear represented 67.2 percent of major export commodities.
+
+The Q2 report identifies clothing and footwear at 36.5 percent and bulk water at 33.7 percent.
+
+These figures may reflect different groupings, source tables or classification treatment. The major commodity groupings must not be assumed to be directly comparable with SITC categories without a documented mapping.
+
+Status: Unresolved; classification investigation required.
+
+### A4.7 Export monthly movements
+
+Q1 SITC figures for manufactured goods classified chiefly by material:
+
+| Month | Value (Million Maloti) |
+|---|---:|
+| January 2026 | 75 |
+| February 2026 | 479 |
+| March 2026 | 97 |
+
+The February increase is substantial. Underlying HS commodity records should be examined before interpreting this as a change in industrial production or export performance.
+
+Status: Requires investigation.
+
+## A5. Q1 Data Handling Rules
+
+For LEIP:
+
+1. Preserve Q1 monthly figures exactly as published.
+2. Preserve Annex I world totals separately from monthly sums.
+3. Do not replace quarterly totals with recalculated monthly sums.
+4. Do not silently adjust the import partner total.
+5. Preserve separate China and Taiwan Annex I records.
+6. Retain SACU and SADC values with their original labels.
+7. Keep major commodity groupings separate from SITC classifications until mapped.
+8. Store publication number, reference period, units, valuation and classification version.
+9. Record future BOS corrections as a new source vintage.
+10. Do not infer economic explanations from individual monthly commodity movements without supporting evidence.
+
+## A6. Outstanding Production Approval Requirements
+
+1. Clarify Q1 monthly-versus-quarterly differences.
+2. Resolve Q1 import partner table arithmetic.
+3. Confirm China and Taiwan partner presentation.
+4. Resolve SACU/SADC labelling discrepancy.
+5. Investigate Q1 export commodity grouping differences.
+6. Investigate the February 2026 manufactured-goods export spike.
+7. Resolve the Q2 SACU import discrepancy documented in the existing Q2 findings.
+8. Investigate the Q2 manufactured-goods export decline.
+9. Verify historical quarterly and annual series consistency.
+10. Confirm BOS data-use and redistribution permissions.
+
+## A7. Updated Validation Summary
+
+| Validation area | Status |
+|---|---|
+| Q1 publication identified | Pass |
+| Q1 reporting period identified | Pass |
+| Q1 methodology documented | Pass |
+| Q1 classification documented | Pass |
+| Q1 monthly trade balance arithmetic | Pass |
+| Q1 monthly-to-quarterly totals | Pending |
+| Q1 import partner arithmetic | Pending |
+| Q1 SACU/SADC consistency | Pending |
+| Q1 commodity grouping comparability | Pending |
+| Q1 and Q2 methodology comparison | Preliminary pass |
+| Historical series validation | Pending |
+| Original publication independently checked | Pending |
+| Redistribution permissions confirmed | Pending |
+
+**Overall status: Preliminary validation only. Q1 and Q2 2026 are not approved for production ingestion.**
+
+## A8. Q1 Source Reference
+
+Bureau of Statistics, Lesotho. Statistical Report No. 15 of 2026: 1st Quarter Foreign Trade Statistics Report 2026.
+
+Reference period: January–March 2026.
+
+Source content supplied to the LEIP project through a complete text transcription of the publication.
+
+---
