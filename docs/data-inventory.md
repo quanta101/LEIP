@@ -1,4 +1,4 @@
-﻿# LEIP Data Inventory
+# LEIP Data Inventory
 
 **Document ID:** LEIP-DATA-INV-001  
 **Date:** 2026-12-01  
@@ -44,6 +44,7 @@ A dataset must not be treated as production approved merely because its figures 
 | LEIP-CPI-HIST-001 | Consumer Price Index historical series | BOS | Sep 2025–Oct 2026 | Monthly | Acquired; preliminary |
 | LEIP-CPI-REPORT-001 | October 2026 CPI report | BOS | October 2026 | Monthly publication | Acquired; preliminary |
 | LEIP-TRADE-QUARTERLY-001 | Foreign trade statistics | BOS | 2026 Q2 | Quarterly report with monthly data | Preliminary validation |
+| LEIP-TRADE-ANNUAL-001 | Annual foreign trade statistics | BOS | 2021–2025 | Annual | Preliminary validation |
 
 **Important:** The coverage shown is the coverage identified in the material currently available to the project. It does not establish that the publisher has no earlier or more recent data.
 
@@ -265,6 +266,70 @@ Transport contributed approximately 2.1 percentage points to annual inflation ac
 
 **Current use:** Candidate for a trade dashboard, with Q2 2026 as an initial reference period. Historical trend analysis requires additional periods.
 
+
+### 4.6 Annual Foreign Trade Statistics
+
+**Dataset ID:** LEIP-TRADE-ANNUAL-001
+
+| Field | Description |
+|---|---|
+| Publisher | Bureau of Statistics (BOS), Lesotho |
+| Publication | Statistical Report No. 8 of 2026 |
+| Title | Annual Foreign Trade Statistics Report 2025 |
+| Reference period | 2021–2025 |
+| Frequency | Annual |
+| Trade system | General Trade System |
+| Import valuation | CIF |
+| Export valuation | FOB |
+| Classification | SITC Rev.4 (provisional; technical note also refers to SITC Rev.3) and HS 2022 |
+| Unit | Million Maloti |
+| Available format | Complete report text pasted into the LEIP conversation |
+
+**Identified data sources:**
+- Revenue Services Lesotho administrative records and ASYCUDA.
+- Lesotho Highlands Development Authority for electricity and bulk water exports.
+- Lesotho Electricity Company for electricity imports.
+
+**Available content:**
+- Annual imports and exports for 2021–2025.
+- Imports and exports by SITC category.
+- Trading partner breakdowns.
+- Partner-by-SITC annex tables.
+- Methodological notes and trade coverage information.
+
+**Annual headline figures:**
+
+| Year | Imports (M million) | Exports (M million) | Calculated trade balance (M million) |
+|---:|---:|---:|---:|
+| 2021 | 26,949 | 13,817 | -13,132 |
+| 2022 | 30,362 | 14,624 | -15,738 |
+| 2023 | 31,814 | 15,217 | -16,597 |
+| 2024 | 33,970 | 18,170 | -15,800 |
+| 2025 | 33,501 | 15,815 | -17,686 |
+
+Trade balances above are calculated by LEIP as exports minus imports. They are not transcribed from a numerical balance table in the report.
+
+**Key observations:**
+- Imports declined by approximately 1.4% in 2025 compared with 2024.
+- Exports declined by approximately 13.0%.
+- The calculated merchandise trade deficit widened by M1,886 million, approximately 11.9%.
+- The 2025 import SITC category values sum to M33,500 million, M1 million below the published total.
+- The 2025 export SITC category values sum to M15,814 million, M1 million below the published total.
+- The report's narrative contains apparent errors in the description of import category shares and the direction of recent trade trends.
+- The executive summary swaps the USA and Belgium export partner percentages shown in the detailed partner table.
+- The report's technical notes refer to SITC Rev.3, while its methodology and annex labels refer to SITC Rev.4.
+- The source report acknowledges that customs records may not capture all international commodity flows.
+
+**Outstanding work:**
+1. Clarify the SITC revision used for the published observations.
+2. Investigate the M1 million differences between category sums and published totals.
+3. Resolve the partner percentage inconsistency in the executive summary.
+4. Obtain the 2025 quarterly foreign trade reports for annual-to-quarterly reconciliation.
+5. Compare the annual observations with the quarterly series without assuming they must match before methodology and coverage are checked.
+6. Confirm BOS data-use and redistribution permissions.
+
+**Current use:** Candidate for annual merchandise trade trend analysis. The series remains under preliminary validation and should be kept separate from quarterly trade observations.
+
 ---
 
 ## 5. Cross-Dataset Considerations
@@ -391,10 +456,12 @@ Original source material must be preserved separately from processed datasets.
 | CPI historical series | Yes | Yes | Partial | No |
 | CPI October report | Yes | Yes | Partial | No |
 | Foreign trade Q2 2026 | Yes | Yes | Yes | No |
+| Foreign trade 2025 annual | Yes | Yes | Yes | No |
 
 ### Main gaps
 
 - Historical monthly foreign trade series.
+- Reconciliation of 2025 annual foreign trade totals with the four quarterly reports for 2025.
 - More complete historical CPI series.
 - Verified annual GDP units and base year.
 - Reconciled quarterly and annual GDP observations.
@@ -404,9 +471,9 @@ Original source material must be preserved separately from processed datasets.
 
 ### Current decision
 
-The project has identified a promising initial collection of official economic datasets.
+The project has identified a promising initial collection of six official economic dataset records, including annual and quarterly foreign trade publications.
 
-However, none of the five dataset records is currently marked production approved.
+However, none of the six dataset records is currently marked production approved.
 
 The next phase should focus on source completeness, validation, historical coverage and data permissions before application ingestion begins.
 
