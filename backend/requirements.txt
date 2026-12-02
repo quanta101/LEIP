@@ -1,0 +1,15 @@
+﻿fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+
+pandas
+numpy
+openpyxl
+
+sqlalchemy
+psycopg[binary]
+
+pytest
+httpx2
